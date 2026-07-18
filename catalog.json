@@ -1,0 +1,27 @@
+{
+  "name": "Arc Labs Studio Team",
+  "version": 1,
+  "counts": {
+    "roles": 8,
+    "thinking_modes": 1,
+    "workflows": 6,
+    "total": 15
+  },
+  "skills": [
+    {"id": "setup-team", "title": "Set Up Team", "type": "workflow"},
+    {"id": "chief-of-staff", "title": "Chief of Staff", "type": "role"},
+    {"id": "product-manager", "title": "Product Manager", "type": "role"},
+    {"id": "tech-lead", "title": "Tech Lead", "type": "role"},
+    {"id": "data-ai-lead", "title": "Data & AI Lead", "type": "role"},
+    {"id": "design-lead", "title": "Design Lead", "type": "role"},
+    {"id": "content-lead", "title": "Content Lead", "type": "role"},
+    {"id": "video-producer", "title": "Video Producer", "type": "role"},
+    {"id": "researcher", "title": "Researcher", "type": "role"},
+    {"id": "first-principles", "title": "First Principles", "type": "thinking_mode"},
+    {"id": "learn", "title": "Learn", "type": "workflow"},
+    {"id": "transfer", "title": "Transfer", "type": "workflow"},
+    {"id": "github-ship", "title": "GitHub Ship", "type": "workflow"},
+    {"id": "swarm", "title": "Swarm", "type": "workflow"},
+    {"id": "dispatch-brief", "title": "Dispatch Brief", "type": "workflow"}
+  ]
+}

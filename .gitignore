@@ -1,0 +1,4 @@
+.DS_Store
+.studio-team/team.yaml
+__pycache__/
+*.pyc

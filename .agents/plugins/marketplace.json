@@ -1,0 +1,21 @@
+{
+  "name": "arc-labs-studio-team",
+  "interface": {
+    "displayName": "Arc Labs Studio Team"
+  },
+  "plugins": [
+    {
+      "name": "arc-labs-studio-team",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/arclabshq/arc-labs-studio-team.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Learn"
+  short_description: "Build understanding through examples and practice"
+  default_prompt: "Use $learn to teach me this topic with a mental model, worked example, and short practice check."
+policy:
+  allow_implicit_invocation: true

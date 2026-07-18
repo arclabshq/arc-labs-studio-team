@@ -1,0 +1,6 @@
+interface:
+  display_name: "Swarm"
+  short_description: "Split broad work into bounded expert tracks"
+  default_prompt: "Use $swarm to decompose this broad problem into independent tracks and merge one reviewed result."
+policy:
+  allow_implicit_invocation: true

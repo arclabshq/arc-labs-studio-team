@@ -1,0 +1,6 @@
+interface:
+  display_name: "Product Manager"
+  short_description: "Shape evidence-based product decisions"
+  default_prompt: "Use $product-manager to turn this idea into a scoped, testable product brief."
+policy:
+  allow_implicit_invocation: true

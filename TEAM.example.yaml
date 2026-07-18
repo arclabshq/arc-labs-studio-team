@@ -1,0 +1,18 @@
+version: 1
+roles:
+  chief-of-staff:
+    display_name: "Chief of Staff"
+  product-manager:
+    display_name: "Product Manager"
+  tech-lead:
+    display_name: "Tech Lead"
+  data-ai-lead:
+    display_name: "Data & AI Lead"
+  design-lead:
+    display_name: "Design Lead"
+  content-lead:
+    display_name: "Content Lead"
+  video-producer:
+    display_name: "Video Producer"
+  researcher:
+    display_name: "Researcher"

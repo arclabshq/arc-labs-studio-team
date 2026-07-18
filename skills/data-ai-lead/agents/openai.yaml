@@ -1,0 +1,6 @@
+interface:
+  display_name: "Data & AI Lead"
+  short_description: "Design trustworthy metrics and AI evaluations"
+  default_prompt: "Use $data-ai-lead to design an evidence plan for this metric, experiment, or AI feature."
+policy:
+  allow_implicit_invocation: true

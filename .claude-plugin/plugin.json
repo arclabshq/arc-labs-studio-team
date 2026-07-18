@@ -1,0 +1,14 @@
+{
+  "name": "arc-labs-studio-team",
+  "version": "0.1.0",
+  "description": "A portable studio team of reusable AI roles and operating workflows.",
+  "author": {
+    "name": "Arc Labs",
+    "url": "https://arclabshq.com"
+  },
+  "homepage": "https://arclabshq.com",
+  "repository": "https://github.com/arclabshq/arc-labs-studio-team",
+  "license": "MIT",
+  "keywords": ["agent-skills", "ai-team", "workflows", "roles"],
+  "skills": "./skills/"
+}

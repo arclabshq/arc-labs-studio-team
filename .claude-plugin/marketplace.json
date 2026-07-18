@@ -1,0 +1,24 @@
+{
+  "name": "arc-labs-studio-team",
+  "owner": {
+    "name": "Arc Labs"
+  },
+  "description": "Portable AI roles and operating workflows from Arc Labs.",
+  "plugins": [
+    {
+      "name": "arc-labs-studio-team",
+      "displayName": "Arc Labs Studio Team",
+      "source": "./",
+      "description": "Eight reusable AI roles, one thinking mode, and six team workflows.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Arc Labs"
+      },
+      "homepage": "https://arclabshq.com",
+      "repository": "https://github.com/arclabshq/arc-labs-studio-team",
+      "license": "MIT",
+      "category": "productivity",
+      "tags": ["agent-skills", "team", "workflows"]
+    }
+  ]
+}

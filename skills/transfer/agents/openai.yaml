@@ -1,0 +1,6 @@
+interface:
+  display_name: "Transfer"
+  short_description: "Create a durable, privacy-safe handoff"
+  default_prompt: "Use $transfer to create a concise handoff that another person or agent can resume from."
+policy:
+  allow_implicit_invocation: true

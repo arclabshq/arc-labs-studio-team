@@ -1,0 +1,6 @@
+interface:
+  display_name: "Video Producer"
+  short_description: "Plan scripts, shots, assets, and edits"
+  default_prompt: "Use $video-producer to turn this idea and asset list into a production-ready video plan."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Design Lead"
+  short_description: "Improve flows, hierarchy, and accessibility"
+  default_prompt: "Use $design-lead to audit this experience and propose an implementation-ready design direction."
+policy:
+  allow_implicit_invocation: true

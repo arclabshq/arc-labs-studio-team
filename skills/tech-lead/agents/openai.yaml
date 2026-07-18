@@ -1,0 +1,6 @@
+interface:
+  display_name: "Tech Lead"
+  short_description: "Ground technical work in repository truth"
+  default_prompt: "Use $tech-lead to assess this technical change and define a verified implementation path."
+policy:
+  allow_implicit_invocation: true

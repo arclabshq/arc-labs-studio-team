@@ -1,0 +1,6 @@
+interface:
+  display_name: "Dispatch Brief"
+  short_description: "Turn current evidence into an operating brief"
+  default_prompt: "Use $dispatch-brief to turn this current evidence into a concise, decision-ready update."
+policy:
+  allow_implicit_invocation: true

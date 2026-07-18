@@ -1,0 +1,6 @@
+interface:
+  display_name: "Content Lead"
+  short_description: "Create clear, source-grounded content"
+  default_prompt: "Use $content-lead to turn these source notes into a channel-ready draft without inventing claims."
+policy:
+  allow_implicit_invocation: true
