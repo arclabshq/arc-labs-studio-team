@@ -1,5 +1,8 @@
 # Arc Labs Studio Team
 
+Built by [Arc Labs](https://www.arclabshq.com/?utm_source=github&utm_medium=referral&utm_campaign=studio-launch), an independent digital studio building websites, web apps, browser games and process automation.
+[Explore our process automation services](https://www.arclabshq.com/services/process-automation).
+
 A portable studio team for Claude Code, Codex, Gemini CLI, and Grok Build.
 
 The bundle uses the open Agent Skills format: one canonical `skills/` directory,
